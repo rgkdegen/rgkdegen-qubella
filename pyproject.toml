@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qubella"
+version = "0.1.0"
+description = "quantum pump.fun desk. 10 agents, one jellyfish, one collapse per trade."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "RGK"}]
+
+[project.scripts]
+qubella = "qubella.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qubella*"]
